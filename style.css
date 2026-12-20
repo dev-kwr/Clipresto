@@ -1,5 +1,7 @@
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#14243c;background:#fafbfc;line-height:1.7;--blue:#165be1}
 *{box-sizing:border-box}
+/* ページ内リンクは、動きを減らす設定の時を除いて、なめらかに送る */
+html{scroll-behavior:smooth}
 body,h1,h2,h3,p,figure{margin:0}
 body{max-width:1200px;padding:0 48px;margin:auto}
 header,nav,footer,.brand{display:flex;align-items:center;gap:24px}
@@ -72,7 +74,7 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 .lane svg{display:block;stroke:var(--blue);stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
 @keyframes go{0%,10%{left:0}45%,100%{left:calc(100% - 40px)}}
 @keyframes back{0%,10%{right:0}45%,100%{right:calc(100% - 40px)}}
-@media(prefers-reduced-motion:reduce){.mouse .r,kbd{animation:none}.lane i{animation:none;left:calc(50% - 20px)}.lane i+i{left:calc(50% - 20px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mouse .r,kbd{animation:none}.lane i{animation:none;left:calc(50% - 20px)}.lane i+i{left:calc(50% - 20px)}}
 @media(max-width:800px){body{padding:0 22px}nav{gap:14px}.hero,.show,.features{grid-template-columns:1fr;gap:32px;padding:28px 0 38px}header{padding:18px 0;gap:8px}.brand{gap:6px;font-size:24px}.brand img{width:33px;height:33px}nav{font-size:13px}.lead{max-width:none}.hero img,.shot{border-radius:16px}.shot img{border-radius:8px 8px 0 0}.status{margin-top:20px}h1{font-size:clamp(38px,11vw,60px)}}
 @media(max-width:430px){header nav a:first-child{display:none}}
 @media(max-width:800px){.cross{padding:38px 0}.stage{grid-template-columns:1fr;padding:22px 7% 0;border-radius:16px}.stage figcaption{margin-bottom:8px}.stage figure:first-child img{border-radius:12px}.stage img{border-radius:12px 12px 0 0}.lane{width:110px;margin:20px auto 16px;transform:rotate(90deg)}.lane svg{transform:rotate(-90deg)}}
