@@ -1,0 +1,48 @@
+name: 不具合の報告 / Bug report
+description: 動作の問題を報告 / Report a problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        この内容は誰でも閲覧できます。コピーした内容、パスワード、同期のキー、個人情報は書き込まないでください。
+
+        This report is public. Do not include copied content, passwords, sync keys, or personal information.
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options: [Mac, Windows, 両方 / Both]
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OSのバージョン / OS version
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Cliprestoのバージョン / Clipresto version
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 問題の内容 / What happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順 / Steps to reproduce
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 公開前の確認 / Before you submit
+      options:
+        - label: 文章と画像に、公開したくない情報が含まれていない / The text and images contain no private information
+          required: true

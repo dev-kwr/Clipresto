@@ -1,0 +1,27 @@
+name: 機能の要望 / Feature request
+description: 追加や改善の提案 / Suggest an improvement
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        この内容は誰でも閲覧できます。個人情報は書き込まないでください。
+
+        This request is public. Do not include personal information.
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options: [Mac, Windows, 両方 / Both]
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: 要望の内容 / Your request
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 使う場面 / When you would use it
