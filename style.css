@@ -66,15 +66,16 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 .stage figcaption{font-weight:650;text-align:center;margin-bottom:14px}
 .stage img{border-radius:16px 16px 0 0;box-shadow:0 8px 30px #163d8033}
 .stage figure:last-child img{width:93%;margin:0 auto}
-.lane{align-self:center;height:96px;position:relative;margin:34px 18px 0}
+.lane{align-self:center;height:96px;position:relative;margin:34px 18px 0;container-type:inline-size}
 .lane:before,.lane:after{content:"";position:absolute;left:0;right:0;top:24px;border-top:2px dashed #165be166}
 .lane:after{top:72px}
-.lane i{position:absolute;z-index:1;top:4px;left:0;width:40px;height:40px;padding:9px;border-radius:12px;background:#fff;box-shadow:0 4px 14px #163d8033;animation:go 3.6s ease-in-out infinite}
+.lane i{position:absolute;z-index:1;top:4px;left:0;width:40px;height:40px;padding:9px;border-radius:12px;background:#fff;box-shadow:0 4px 14px #163d8033;animation:go 3.6s infinite;will-change:transform,opacity}
 .lane i+i{top:52px;left:auto;right:0;animation-name:back;animation-delay:1.8s}
 .lane svg{display:block;stroke:var(--blue);stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
-@keyframes go{0%,10%{left:0}45%,100%{left:calc(100% - 40px)}}
-@keyframes back{0%,10%{right:0}45%,100%{right:calc(100% - 40px)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mouse .r,kbd{animation:none}.lane i{animation:none;left:calc(50% - 20px)}.lane i+i{left:calc(50% - 20px)}}
+/* leftを動かすと位置が画素にそろえられてカクつくので、transformで動かす。端に戻る瞬間は消しておく */
+@keyframes go{0%{transform:none;opacity:0}6%{opacity:1}10%{transform:none;animation-timing-function:cubic-bezier(.45,0,.25,1)}48%{transform:translateX(calc(100cqw - 40px))}86%{opacity:1}94%,100%{transform:translateX(calc(100cqw - 40px));opacity:0}}
+@keyframes back{0%{transform:none;opacity:0}6%{opacity:1}10%{transform:none;animation-timing-function:cubic-bezier(.45,0,.25,1)}48%{transform:translateX(calc(40px - 100cqw))}86%{opacity:1}94%,100%{transform:translateX(calc(40px - 100cqw));opacity:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mouse .r,kbd{animation:none}.lane i{animation:none;opacity:1;left:calc(50% - 20px)}.lane i+i{left:calc(50% - 20px)}}
 @media(max-width:800px){body{padding:0 22px}nav{gap:14px}.hero,.show,.features{grid-template-columns:1fr;gap:32px;padding:28px 0 38px}header{padding:18px 0;gap:8px}.brand{gap:6px;font-size:24px}.brand img{width:33px;height:33px}nav{font-size:13px}.lead{max-width:none}.hero img,.shot{border-radius:16px}.shot img{border-radius:8px 8px 0 0}.status{margin-top:20px}h1{font-size:clamp(38px,11vw,60px)}}
 @media(max-width:430px){header nav a:first-child{display:none}}
 @media(max-width:800px){.cross{padding:38px 0}.stage{grid-template-columns:1fr;padding:22px 7% 0;border-radius:16px}.stage figcaption{margin-bottom:8px}.stage figure:first-child img{border-radius:12px}.stage img{border-radius:12px 12px 0 0}.lane{width:110px;margin:20px auto 16px;transform:rotate(90deg)}.lane svg{transform:rotate(-90deg)}}
