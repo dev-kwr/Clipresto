@@ -6,15 +6,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.devkwr.clipresto</sparkle:bundleIdentifier>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 21 Dec 2026 18:19:24 +0900</pubDate>
+            <pubDate>Mon, 21 Dec 2026 19:14:29 +0900</pubDate>
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/dev-kwr/Clipresto/releases/download/v1.0.0/Clipresto-mac.zip" length="2612313" type="application/octet-stream" sparkle:edSignature="v/LmW91RISLFNwBm6rWB6ilpHvwaLS8Y825/HJsC7s/vt0NeGjmM/GcvZD1LQRp2HvidtzF3wKiTW+jHaSgWAg=="></enclosure>
+            <enclosure url="https://github.com/dev-kwr/Clipresto/releases/download/v1.0.0/Clipresto-mac.zip" length="3930569" type="application/octet-stream" sparkle:edSignature="bHehMGHQf+5fGwe8o1ErvturLnMefCHq3sRqWQW3HSMjT9Qt27FYn1oK+1K+jOubXDp3b81vei1olxuVgvQTAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9+gWa5MzP1L/SOGTqYrskx22HDKPRjmTykvyYeuWFrLEGH3uQrorKehJ33jZ1hjZnh+FU40NnvIvoWRVVn//Dg==
-length: 1202
+edSignature: at1P2VXyQtckSTpf4i5DAfy+V3HY7DPZIepK0ZP7YYio5lXai28WUhap4UxSqZOn5VYOBChf3Pps6wNupc68CQ==
+length: 1123
 -->
