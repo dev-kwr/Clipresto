@@ -79,3 +79,24 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 @media(max-width:800px){body{padding:0 22px}nav{gap:14px}.hero,.show,.features{grid-template-columns:1fr;gap:32px;padding:28px 0 38px}header{padding:18px 0;gap:8px}.brand{gap:6px;font-size:24px}.brand img{width:33px;height:33px}nav{font-size:13px}.lead{max-width:none}.hero img,.shot{border-radius:16px}.shot img{border-radius:8px 8px 0 0}.status{margin-top:20px}h1{font-size:clamp(38px,11vw,60px)}}
 @media(max-width:430px){header nav a:first-child{display:none}}
 @media(max-width:800px){.cross{padding:38px 0}.stage{grid-template-columns:1fr;padding:22px 7% 0;border-radius:16px}.stage figcaption{margin-bottom:8px}.stage figure:first-child img{border-radius:12px}.stage img{border-radius:12px 12px 0 0}.lane{width:110px;margin:20px auto 16px;transform:rotate(90deg)}.lane svg{transform:rotate(-90deg)}}
+
+/* ダウンロード */
+.get{margin-top:28px;display:grid;grid-template-columns:repeat(2,max-content);align-items:center;gap:12px}
+.how{grid-column:1/-1}
+.btn{display:flex;align-items:center;gap:10px;padding:11px 20px 11px 16px;border-radius:14px;background:var(--blue);color:#fff;font-weight:650;font-size:15px;line-height:1.3}
+.btn small{display:block;font-size:12px;font-weight:500;opacity:.85}
+.btn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.btn.sub{background:#fff;color:#14243c;border:1px solid #bccadd;padding:10px 20px}
+.btn:hover,.btn:focus-visible{color:#fff;text-decoration:none;background:#0f4cc4}
+.btn.sub:hover,.btn.sub:focus-visible{color:#14243c;background:#f0f4fa}
+.how{font-size:14px;color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.install{padding:56px 0;border-bottom:1px solid #dbe2ec}
+.install h2{font-size:clamp(24px,2.7vw,32px);margin:0 0 22px}
+.install .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+.install article{background:#fff;border:1px solid #d3deed;border-radius:16px;padding:22px 26px}
+.install h3{font-size:18px;margin:0 0 10px}
+.install ol{margin:0;padding-left:1.4em;color:#14243c;font-size:15px}
+.install li+li{margin-top:6px}
+.install p{font-size:14px;margin-top:14px}
+.install a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:800px){.install{padding:38px 0}.install .cols{grid-template-columns:1fr}.get{margin-top:20px;grid-template-columns:max-content}}
