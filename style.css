@@ -100,3 +100,12 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 .install p{font-size:14px;margin-top:14px}
 .install a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:800px){.install{padding:38px 0}.install .cols{grid-template-columns:1fr}.get{margin-top:20px;grid-template-columns:max-content}}
+
+.movie{padding:60px 0 20px}
+.movie h2{font-size:clamp(24px,2.7vw,32px);line-height:1.4;margin:0 0 24px}
+.player{position:relative}
+.player video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:24px;background:#d1e2fc;box-shadow:0 0 0 1px #14243c1f}
+.play{position:absolute;inset:0;margin:auto;width:88px;height:88px;border:0;border-radius:50%;background:var(--blue);box-shadow:0 10px 30px #163d8059;cursor:pointer;padding:0}
+.play svg{width:46px;height:46px;fill:#fff;display:block;margin:auto}
+.play:hover{background:#0f4cc4}.play:focus-visible{outline:3px solid #14243c;outline-offset:4px}
+@media(max-width:800px){.movie{padding:38px 0 0}.player video{border-radius:16px}.play{width:64px;height:64px}.play svg{width:34px;height:34px}}

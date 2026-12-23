@@ -31,6 +31,14 @@
 <div class="get"><a class="btn" href="https://github.com/dev-kwr/Clipresto/releases/latest/download/Clipresto-mac.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Mac版をダウンロード<small>macOS 14以降</small></span></a><a class="btn sub" href="https://apps.microsoft.com/detail/9PFTL621M7HK"><span>Microsoft Storeで入手<small>Windows 10以降</small></span></a><a class="how" href="#download">ダウンロードと開き方</a></div></div>
 <figure><img src="menu-ja.jpg" width="1370" height="1250" alt="Mac版のメニュー。画像の行を選び、右に拡大プレビューを表示"></figure>
 </section>
+<section class="movie" id="movie">
+<h2>40秒でわかるClipresto</h2>
+<div class="player"><video src="movie-ja.mp4" poster="movie-ja.jpg" width="1920" height="1080" controls playsinline muted preload="none" aria-label="Cliprestoの紹介動画。文章、画像、検索、定型文、同期の順に、貼り付けるまでの操作を紹介"></video></div>
+<script>
+// 最初は大きい再生ボタンだけを出し、押したらブラウザ標準の操作欄に替える(スクリプトが動かない時は、始めから標準の操作欄)
+(()=>{const v=document.querySelector(".movie video"),b=document.createElement("button");b.type="button";b.className="play";b.setAttribute("aria-label","動画を再生");b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';v.controls=false;b.onclick=()=>{b.remove();v.controls=true;v.play();v.focus()};v.after(b)})();
+</script>
+</section>
 <section class="cross" id="features">
 <div><h2>Macも、Windowsも、何台でも</h2><p>1台でコピーした文章や画像を、他の端末でそのまま貼り付け。定型文も同じ物を使えます。<br>組み合わせは自由で、仮想環境も端末の1つとして同期できます。</p></div>
 <div class="stage">
