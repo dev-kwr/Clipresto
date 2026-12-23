@@ -27,7 +27,7 @@ if(k!=="ja"&&(k==="en"||!(navigator.languages||[navigator.language]).some(l=>/^j
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=2e5b8418">
+<link rel="stylesheet" href="style.css?v=e0358451">
 <header><a class="brand" href="index.html"><img src="icon.svg" width="40" height="40" alt="">Clipresto</a>
 <nav><a href="#features">機能</a><a href="#download">インストール</a><a href="#guide">使い方</a><a href="en.html" lang="en" hreflang="en">English</a></nav></header>
 <script>document.querySelector('header a[hreflang]').onclick=e=>{try{localStorage.setItem("lang",e.currentTarget.hreflang)}catch{}}</script>
@@ -61,7 +61,7 @@ if(k!=="ja"&&(k==="en"||!(navigator.languages||[navigator.language]).some(l=>/^j
 </div>
 </section>
 <section class="cross">
-<div><h2>MacもWindowsも何台でも</h2><p>1台でコピーした文章や画像を他の端末でそのまま貼り付け。定型文も共通で使えます。<br>組み合わせは自由で、仮想環境も端末の1つとして同期できます。</p></div>
+<div><h2>MacもWindowsも何台でも</h2><p>1台でコピーした文章や画像を他の端末でそのまま貼り付け。定型文も共通で使えます。<br>組み合わせは自由で、仮想環境も端末の1つとして同期できます。</p><a class="how" href="#sync">同期の設定手順</a></div>
 <div class="stage">
 <figure><figcaption>Mac</figcaption><img src="sync-mac-ja.png" width="590" height="194" alt="「会議は15時から」を先頭に表示したMac版のメニュー"></figure>
 <div class="lane" aria-hidden="true"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg></i></div>
@@ -113,6 +113,37 @@ if(k!=="ja"&&(k==="en"||!(navigator.languages||[navigator.language]).some(l=>/^j
 <li>詳しくは<a href="privacy.html">プライバシーポリシー</a></li>
 </ul></article>
 </div>
+</section>
+<section class="sync" id="sync">
+<h2>同期の設定</h2>
+<div class="first"><div><h3><b>1</b>すべての端末で同期をオン</h3><ol>
+<li>メニューの「設定...」から「プロファイルと同期」を開く</li>
+<li>使うプロファイルの「同期」をオンにする</li>
+</ol><p>同じ名前のプロファイル同士が同期します。</p></div>
+<div class="ui" aria-hidden="true"><div><span>仕事<em>使用中</em></span><span>同期<i class="sw"></i></span></div><div><span>プライベート</span><span>同期<i class="sw off"></i></span></div></div></div>
+<h3 class="or"><b>2</b>端末をつなぐ<small>どちらの方法でも同期できます</small></h3>
+<div class="cols">
+<article><h4>同じネットワークの端末</h4>
+<div class="ui code" aria-hidden="true"><div>「Windows PC」と接続</div><strong>482 913</strong><div class="b"><span>キャンセル</span><span>接続</span></div></div>
+<ol>
+<li>片方の端末で「端末を追加...」をクリック</li>
+<li>一覧から相手の端末を選んで「追加」をクリック</li>
+<li>両方の画面に同じコードが出たら両方で「接続」をクリック</li>
+</ol><p>「同期先」に「オンライン」と表示されれば完了です。<br>3台目からは同期中のどれか1台とつなぐとすべての端末と同期します。</p></article>
+<article><h4>離れた場所の端末(クラウド経由)</h4>
+<div class="ui code" aria-hidden="true"><div>同期のキー</div><strong>K7QM-4XTD-92PW</strong><div class="b"><span>閉じる</span></div></div>
+<ol>
+<li>両方の端末にクラウドのアプリを入れて同じアカウントでサインイン</li>
+<li>1台目で「クラウドを追加...」をクリックし、クラウドを選んで「保存」をクリック</li>
+<li>追加したクラウドの「設定...」で「同期のキーを表示」をクリック</li>
+<li>キーを表示したまま2台目で同じクラウドを追加し、キーを入力して「保存」をクリック</li>
+</ol><p>Googleドライブ、iCloud Drive、Dropbox、OneDriveに対応しています。<br>キーの有効期限は10分です。</p></article>
+</div>
+<div class="help"><h3>つながらない時</h3><ul>
+<li>「同期」が両方の端末でオンになっているかを確認</li>
+<li>Macはローカルネットワーク、Windowsはファイアウォールの通信を許可</li>
+<li>会社や公共のネットワーク、VPNで端末が見つからない時はクラウド経由でつなぐ</li>
+</ul></div>
 </section>
 <section class="install uninstall">
 <h2>アンインストール</h2>
