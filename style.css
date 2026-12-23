@@ -151,19 +151,19 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 .cross .how{display:inline-block;margin-top:10px}
 .sync{padding:56px 0;border-bottom:1px solid #dbe2ec}
 .sync h2{font-size:clamp(24px,2.7vw,32px);margin:0 0 22px}
-.sync h3{display:flex;align-items:center;gap:10px;font-size:18px}
+.sync h3{display:flex;align-items:center;gap:10px;font-size:18px;margin:30px 0 14px}.sync h2+h3{margin-top:0}
 .sync h3 b{width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-size:14px;line-height:26px;text-align:center;flex:none}
 .sync h3 small{font-size:14px;font-weight:500;color:#5d6b80}
-.sync .or{margin:30px 0 14px}
 .first,.sync article,.help{background:#fff;border:1px solid #d3deed;border-radius:16px;padding:22px 26px}
 .first{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;align-items:center}
 .sync .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .sync h4{font-size:17px;margin:0 0 14px}
 .sync ol,.sync ul{margin:14px 0 0;padding-left:1.4em;font-size:15px}
 .sync ul{color:#475971}
+.sync .first ol{margin-top:0}
 .sync li+li{margin-top:6px}
 .sync p{font-size:14px;margin-top:12px}
-.help{margin-top:24px}.help h3{font-size:16px}.help ul{margin-top:8px}
+.help{margin-top:24px}.help h3{font-size:16px;margin:0}.help ul{margin-top:8px}
 .ui{background:#f1f5fb;border-radius:12px;padding:6px 18px;font-size:14px;color:#14243c}
 .ui>div{display:flex;justify-content:space-between;align-items:center;padding:11px 0}
 .ui>div+div{border-top:1px solid #d9e2ef}
