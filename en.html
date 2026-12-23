@@ -22,7 +22,7 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=077f6515">
+<link rel="stylesheet" href="style.css?v=67562e79">
 <header><a class="brand" href="en.html"><img src="icon.svg" width="40" height="40" alt="">Clipresto</a>
 <nav><a href="#features">Features</a><a href="#download">Install</a><a href="#guide">Guide</a><a href="index.html" lang="ja" hreflang="ja">日本語</a></nav></header>
 <script>document.querySelector('header a[hreflang]').onclick=e=>{try{localStorage.setItem("lang",e.currentTarget.hreflang)}catch{}}</script>
@@ -36,7 +36,7 @@
 <figure><img src="menu-en.jpg" width="1404" height="1250" alt="Clipresto menu on Mac with an image selected and a large preview beside it"></figure>
 </section>
 <section class="cross" id="features">
-<div><h2>Mac, Windows, and as many as you like</h2><p>Copy text or an image on one device and paste it on another. Your snippets come along too. Mix devices any way you want, virtual machines included.</p></div>
+<div><h2>Mac, Windows, and as many as you like</h2><p>Copy text or an image on one device and paste it on another. Your snippets come along too. Mix devices any way you want, virtual machines included.</p><a class="how" href="#sync">How to set up sync</a></div>
 <div class="stage">
 <figure><figcaption>Mac</figcaption><img src="sync-mac-en.png" width="540" height="194" alt="Clipresto menu on Mac with “Meeting at 3 PM” at the top"></figure>
 <div class="lane" aria-hidden="true"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg></i></div>
@@ -87,6 +87,38 @@
 <li>See the <a href="privacy-en.html">Privacy Policy</a> for details</li>
 </ul></article>
 </div>
+</section>
+<section class="sync" id="sync">
+<h2>How to set up sync</h2>
+<h3><b>1</b>Turn on sync on every device</h3>
+<div class="first"><div><ol>
+<li>Open Settings… from the menu and go to Profiles &amp; Sync</li>
+<li>Turn on Sync for the profile you want to use</li>
+</ol><p>Profiles with the same name sync with each other.</p></div>
+<div class="ui" aria-hidden="true"><div><span>Work<em>Active</em></span><span>Sync<i class="sw"></i></span></div><div><span>Personal</span><span>Sync<i class="sw off"></i></span></div></div></div>
+<h3><b>2</b>Connect your devices<small>Set up once, either way</small></h3>
+<div class="cols">
+<article><h4>On the same network</h4>
+<div class="ui code" aria-hidden="true"><div>Connect to “Windows PC”</div><strong>482 913</strong><div class="b"><span>Cancel</span><span>Connect</span></div></div>
+<ol>
+<li>On one device, click Add Device… under Destinations</li>
+<li>Choose the other device from the list and click Add</li>
+<li>When the same code appears on both devices, click Connect on each</li>
+</ol><p>You’re done when the device shows Online under Destinations.<br>To add a third device or more, connect it to any device that is already syncing.</p></article>
+<article><h4>In different places (through the cloud)</h4>
+<div class="ui code" aria-hidden="true"><div>Sync key</div><strong>K7QM-4XTD-92PW</strong><div class="b"><span>Close</span></div></div>
+<ol>
+<li>Install the same cloud app on both devices and sign in to the same account</li>
+<li>On the first device, click Add Cloud… under Destinations, choose the cloud, and click Save</li>
+<li>Open Settings… for the cloud you added and click Show Sync Key</li>
+<li>With the key still showing, add the same cloud on the second device, enter the key, and click Save</li>
+</ol><p>Works with Google Drive, iCloud Drive, Dropbox, and OneDrive.<br>The key expires after 10 minutes.</p></article>
+</div>
+<div class="help"><h3>If your devices won’t connect</h3><ul>
+<li>Check that Sync is on for both devices</li>
+<li>Allow local network access on Mac and allow Clipresto through the firewall on Windows</li>
+<li>If a device can’t be found on a work or public network or a VPN, connect through the cloud instead</li>
+</ul></div>
 </section>
 <section class="install uninstall">
 <h2>How to uninstall</h2>

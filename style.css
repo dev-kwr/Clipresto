@@ -136,7 +136,7 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 @media(max-width:800px){.merit{padding:38px 0}.r.head{display:none}.r{grid-template-columns:22px 1fr;gap:6px 10px;padding:18px 20px}.r h3,.r .was{grid-column:1/-1}.r:nth-child(2){border-top:0}}
 
 /* 名前の元になった言葉。辞書の1項目のように明朝体で組む */
-.word{display:grid;grid-template-columns:260px 1fr;gap:20px 40px;padding:44px 0;border-bottom:1px solid #dbe2ec;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",Georgia,serif}
+.word{display:grid;grid-template-columns:auto auto;justify-content:center;gap:20px 72px;padding:44px 0;border-bottom:1px solid #dbe2ec;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",Georgia,serif}
 .word p{color:#14243c;max-width:none}
 .word .head{font:600 40px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.01em}
 .word .read{margin-top:10px;font-size:14px;color:#5d6b80}
@@ -145,7 +145,7 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 .word b{display:inline-block;margin-right:9px;padding:0 7px;border:1px solid #9aa8bb;border-radius:3px;font-size:12px;line-height:1.6;font-weight:400;color:#43536c}
 .word .name{margin-top:12px;padding-top:12px;border-top:1px dotted #b4c0d0;font-size:14px;color:#43536c}
 .word .name span{margin-right:12px;font:600 16px/1 Georgia,"Times New Roman",serif;color:#14243c}
-@media(max-width:800px){.word{grid-template-columns:1fr;padding:34px 0}.word .head{font-size:34px}.tag{font-size:14px}}
+@media(max-width:800px){.word{grid-template-columns:auto;padding:34px 0}.word .head{font-size:34px}.tag{font-size:14px}}
 
 /* 同期の設定。画面の図は、アプリの画面を簡単にした物 */
 .cross .how{display:inline-block;margin-top:10px}
