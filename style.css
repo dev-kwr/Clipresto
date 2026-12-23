@@ -13,7 +13,7 @@ a:hover,a:focus-visible{color:var(--blue);text-decoration-color:currentColor}
 .brand:hover,.brand:focus-visible{color:inherit}
 nav,footer{font-size:14px;color:#43536c}
 .hero,.cross,.show,.features,details{border-bottom:1px solid #dbe2ec}
-.hero{display:grid;grid-template-columns:1fr 1.32fr;gap:4%;align-items:center;padding:34px 0 60px}
+.hero{display:grid;grid-template-columns:1fr 1.12fr;gap:4%;align-items:center;padding:34px 0 60px}
 .show{display:grid;grid-template-columns:1fr 1.32fr;gap:4%;align-items:center;padding:60px 0}
 .show h2{font-size:clamp(24px,2.7vw,32px);line-height:1.4;margin:0 0 14px}
 .tag{font-size:15px;color:#5d6b80;font-weight:650}
@@ -113,11 +113,36 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 @media(max-width:800px){.guide{padding:38px 0}.guide .cols{grid-template-columns:1fr}}
 @media(max-width:800px){.install{padding:38px 0}.install .cols{grid-template-columns:1fr}.get{margin-top:20px;grid-template-columns:max-content}}
 
-.movie{padding:60px 0 20px}
+.movie{padding:60px 0 56px;border-bottom:1px solid #dbe2ec}
 .movie h2{font-size:clamp(24px,2.7vw,32px);line-height:1.4;margin:0 0 24px}
 .player{position:relative}
 .player video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:24px;background:#d1e2fc;box-shadow:0 0 0 1px #14243c1f}
 .play{position:absolute;inset:0;margin:auto;width:88px;height:88px;border:0;border-radius:50%;background:var(--blue);box-shadow:0 10px 30px #163d8059;cursor:pointer;padding:0;transition:background-color .2s}
 .play svg{width:46px;height:46px;fill:#fff;display:block;margin:auto}
 .play:hover{background:#0f4cc4}.play:focus-visible{outline:3px solid #14243c;outline-offset:4px}
-@media(max-width:800px){.movie{padding:38px 0 0}.player video{border-radius:16px}.play{width:64px;height:64px}.play svg{width:34px;height:34px}}
+.player video[hidden]{display:none}
+@media(max-width:800px){.movie{padding:38px 0}.player video{border-radius:16px}.play{width:64px;height:64px}.play svg{width:34px;height:34px}}
+
+/* これまでの手間との比べ */
+.merit{padding:56px 0;border-bottom:1px solid #dbe2ec}
+.merit h2{font-size:clamp(24px,2.7vw,32px);margin:0 0 22px}
+.rows{background:#fff;border:1px solid #d3deed;border-radius:16px;overflow:hidden}
+.r{display:grid;grid-template-columns:1.25fr 1.15fr 24px 1.3fr;gap:20px;align-items:center;padding:20px 26px;border-top:1px solid #e3eaf4}
+.r.head{border-top:0;padding-block:12px;font-size:13px;font-weight:650;color:#5d6b80;background:#f3f7fd}
+.r h3{font-size:16px;line-height:1.5;margin:0}
+.r .was{font-size:15px;color:#5d6b80}
+.r .now{font-size:16px;font-weight:650;color:var(--blue)}
+.r svg{width:22px;height:22px;fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:800px){.merit{padding:38px 0}.r.head{display:none}.r{grid-template-columns:22px 1fr;gap:6px 10px;padding:18px 20px}.r h3,.r .was{grid-column:1/-1}.r:nth-child(2){border-top:0}}
+
+/* 名前の元になった言葉。辞書の1項目のように明朝体で組む */
+.word{display:grid;grid-template-columns:260px 1fr;gap:20px 40px;padding:44px 0;border-bottom:1px solid #dbe2ec;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",Georgia,serif}
+.word p{color:#14243c;max-width:none}
+.word .head{font:600 40px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+.word .read{margin-top:10px;font-size:14px;color:#5d6b80}
+.word ol{margin:0;padding-left:1.6em;font-size:15px;line-height:1.9}
+.word li::marker{font-weight:700}
+.word li b{display:inline-block;margin-right:9px;padding:0 7px;border:1px solid #9aa8bb;border-radius:3px;font-size:12px;line-height:1.6;font-weight:400;color:#43536c}
+.word .name{margin-top:12px;padding-top:12px;border-top:1px dotted #b4c0d0;font-size:14px;color:#43536c}
+.word .name span{margin-right:12px;font:600 16px/1 Georgia,"Times New Roman",serif;color:#14243c}
+@media(max-width:800px){.word{grid-template-columns:1fr;padding:34px 0}.word .head{font-size:34px}.tag{font-size:14px}}
