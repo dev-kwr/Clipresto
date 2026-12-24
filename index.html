@@ -2,11 +2,11 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
 <script>
-// ブラウザの言語に日本語が無い人には、英語のページを出す。自分で言語を選んだ人(lang)と、サイトの中から来た人はそのまま
+// ブラウザの言語に日本語が無い人には、英語のページを出す。自分で言語を選んだ人(lang)と、サイトの中から来た人はそのまま。
+// 検索エンジンのロボットは英語の設定で読みに来るので、日本語のページも検索に載るように除く
 (()=>{let k;try{k=localStorage.getItem("lang")}catch{}
-if(k!=="ja"&&(k==="en"||!(navigator.languages||[navigator.language]).some(l=>/^ja\b/i.test(l)))&&!document.referrer.startsWith(location.origin+"/Clipresto/"))location.replace("en.html"+location.hash)})();
+if(k!=="ja"&&(k==="en"||!(navigator.languages||[navigator.language]).some(l=>/^ja\b/i.test(l)))&&!/bot|crawl|spider|slurp/i.test(navigator.userAgent)&&!document.referrer.startsWith(location.origin+"/Clipresto/"))location.replace("en.html"+location.hash)})();
 </script>
 <title>Clipresto | Mac・Windows用クリップボードアプリ</title>
 <meta name="description" content="コピーの履歴も定型文も、メニューから選んで貼り付け。無料のクリップボードアプリです。">
@@ -21,6 +21,7 @@ if(k!=="ja"&&(k==="en"||!(navigator.languages||[navigator.language]).some(l=>/^j
 <meta property="og:image:alt" content="Cliprestoのメニュー。画像の行を選び、右に拡大プレビューを表示">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dev-kwr.github.io/Clipresto/">
 <link rel="alternate" hreflang="ja" href="https://dev-kwr.github.io/Clipresto/">
 <link rel="alternate" hreflang="en" href="https://dev-kwr.github.io/Clipresto/en.html">
 <link rel="alternate" hreflang="x-default" href="https://dev-kwr.github.io/Clipresto/en.html">
