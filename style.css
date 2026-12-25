@@ -113,7 +113,7 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 .guide li+li{margin-top:6px}
 .guide a{color:var(--blue)}
 @media(max-width:800px){.guide{padding:38px 0}.guide .cols{grid-template-columns:1fr}}
-@media(max-width:800px){.install{padding:38px 0}.install .cols{grid-template-columns:1fr}.get{margin-top:20px;grid-template-columns:max-content}}
+@media(max-width:800px){.install{padding:38px 0}.install .cols{grid-template-columns:1fr}.get{margin-top:20px;grid-template-columns:minmax(0,max-content)}}
 
 .movie{padding:60px 0 56px;border-bottom:1px solid #dbe2ec}
 .movie h2{font-size:clamp(24px,2.7vw,32px);line-height:1.4;margin:0 0 24px}
