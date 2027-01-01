@@ -1,6 +1,6 @@
 # Clipresto
 
-Mac・Windows用の無料のクリップボードアプリ
+Mac・Windows用のクリップボードアプリ
 
 - 公式サイト：https://dev-kwr.github.io/Clipresto/
 - [利用条件](https://dev-kwr.github.io/Clipresto/terms.html)(ダウンロードまたは利用により、同意したものとみなします)
@@ -11,7 +11,7 @@ Mac・Windows用の無料のクリップボードアプリ
 
 ---
 
-A free clipboard app for Mac and Windows.
+A clipboard app for Mac and Windows.
 
 - Website: https://dev-kwr.github.io/Clipresto/en.html
 - [Terms](https://dev-kwr.github.io/Clipresto/terms-en.html) (by downloading or using the app, you agree to them)
