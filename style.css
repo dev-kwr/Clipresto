@@ -102,6 +102,8 @@ kbd{font:600 14px/1 inherit;font-family:inherit;min-width:34px;height:32px;paddi
 .install ol{margin:0;padding-left:1.4em;color:#14243c;font-size:15px}
 .install li+li{margin-top:6px}
 .install p{font-size:14px;margin-top:14px}
+.install h4{font-size:15px;margin:20px 0 0;padding-top:18px;border-top:1px solid #dbe2ec}
+.install h4+p{margin:6px 0 10px}
 .install a{color:var(--blue)}
 .uninstall .cols{grid-template-columns:1fr 1fr}.uninstall p{font-size:15px;margin:0}
 .guide{padding:56px 0;border-bottom:1px solid #dbe2ec}

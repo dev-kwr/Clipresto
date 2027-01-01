@@ -22,7 +22,7 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=f8c0d04e">
+<link rel="stylesheet" href="style.css?v=119eb3f1">
 <header><a class="brand" href="en.html"><img src="icon.svg" width="40" height="40" alt="">Clipresto</a>
 <nav><a href="#features">Features</a><a href="#download">Install</a><a href="#guide">Guide</a><a href="index.html" lang="ja" hreflang="ja">日本語</a></nav></header>
 <script>document.querySelector('header a[hreflang]').onclick=e=>{try{localStorage.setItem("lang",e.currentTarget.hreflang)}catch{}}</script>
@@ -58,10 +58,14 @@
 <div class="cols">
 <article><h3>Mac</h3><ol>
 <li>Open the downloaded file and drag Clipresto to Applications in the window that appears</li>
-<li>Double-click Clipresto in the Applications folder. If a message says it can’t be opened, click Done</li>
-<li>Open System Settings, go to Privacy &amp; Security, and click Open Anyway near the bottom</li>
-<li>Click Open Anyway again and enter your Mac password</li>
-</ol><p>Because Clipresto is distributed outside the App Store, this is needed only the first time.<br>After that, just double-click to open it.<br>For details, see <a href="https://support.apple.com/en-us/102445">Apple Support</a>.</p></article>
+<li>Double-click Clipresto in the Applications folder. If a message asks whether to open it, click Open</li>
+<li>When asked for Accessibility permission, follow the steps shown</li>
+</ol><p>Clipresto is notarized by Apple.</p>
+<h4>Updating from 1.0.10 or earlier</h4><p>You need to do this only once. Your history and settings are kept.</p><ol>
+<li>If a message says Clipresto is different from the version you used before, choose to open it anyway</li>
+<li>When Clipresto says its permission is missing, open System Settings from that message</li>
+<li>Remove Clipresto from the list with “−”, then add it again with “+”</li>
+</ol></article>
 <article><h3>Windows</h3><ol>
 <li>Click Get on the <a href="https://apps.microsoft.com/detail/9PFTL621M7HK">Microsoft Store page</a></li>
 <li>Open Clipresto from the Start menu</li>
